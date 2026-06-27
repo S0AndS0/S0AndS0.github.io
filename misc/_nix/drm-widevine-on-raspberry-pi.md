@@ -2,7 +2,7 @@
 vim: spell nowrap textwidth=79
 title: DRM Widevine on Raspberry Pi
 description: Partially functional setup for chromium and gecko based browsers with investigation notes on where things are broken
-date: 2026-06-24 10:12 -0000
+date: 2026-06-26 21:44 -0000
 date_updated: 2026-06-25 20:14 -0000
 categories: nix
 tags: [ nix, nixos, raspbery-pi, linux, drm ]
@@ -60,6 +60,14 @@ attribution:
       href: https://wiki.pine64.org/wiki/PineTab2_FAQ#Can_PineTab2_play_back_DRM_content_such_as_Netflix%3F
       title: Can PineTab2 play back DRM content such as Netflix?
 
+    - text: MDN -- User Agent
+      href: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent/Firefox
+      title: Mozilla Developer Network documentation about Firefox user-agent
+
+    - text: NetFlix Help -- supported browsers and system requirements
+      href: https://help.netflix.com/en/node/30081
+      title: supported browsers and system requirements
+
 social_comment:
   links:
     - text: Blue Sky
@@ -95,6 +103,9 @@ system wide, for applying explicit modifications to various web-browsers;
 
 rec {
   chromium.drm = {
+    default.user-agent.netflix =
+      "Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36";
+
     brave.package.overrideAttrs.postInstall = ''
       mkdir -p $out/opt/brave.com/brave/WidevineCdm/_platform_specific/linux_arm64
 
@@ -210,7 +221,7 @@ in
     });
 
     commandLineArgs = [
-      "--user-agent='Mozilla/5.0 (X11; CrOS x86_64 14541.0.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36'"
+      "--user-agent='${package-modifications_web-browsers.chromium.drm.default.user-agent.netflix}'"
     ];
   };
 
