@@ -6,23 +6,23 @@ date: 2026-08-08 10:36 0000
 time_to_live: 1800
 tags: [ DM, LinkedIn, RAT, scam ]
 image: assets/images/scammers/2026-08-08_Claudia-Pieterse-Deep-of-Shabak-Inc/LinkedIn-Header.png
-# social_comment:
-#   links:
-#     - text: Blue Sky
-#       href:
-#       title: Link to thread for this post
-#
-#     - text: LinkedIn
-#       href:
-#       title: Link to LinkedIn thread for this post
-#
-#     - text: Mastodon
-#       href:
-#       title: Link to Toot thread for this post
-#
-#     - text: Twitter
-#       href:
-#       title: Link to Tweet thread for this post
+social_comment:
+  links:
+    - text: Blue Sky
+      href: https://bsky.app/profile/s0-and-s0.bsky.social/post/3msr2546iic2t
+      title: Link to thread for this post
+
+    - text: LinkedIn
+      href: https://www.linkedin.com/feed/update/urn:li:share:7492693583813054465/
+      title: Link to LinkedIn thread for this post
+
+    - text: Mastodon
+      href: https://mastodon.social/@S0AndS0/117073330996427592
+      title: Link to Toot thread for this post
+
+    - text: Twitter
+      href: https://x.com/S0_And_S0/status/2086927496490934387
+      title: Link to Tweet thread for this post
 ---
 
 
@@ -41,7 +41,7 @@ ______
 - [Attachments and links][heading__attachments_and_links]
   - [Job Description][heading__job_description]
   - [Backend Engineer Python-FastAPI][heading__backend_engineer_pythonfastapi]
-<!-- - [Got something to say about that?](#heading__social_comment) -->
+- [Got something to say about that?](#heading__social_comment)
 
 
 ______
@@ -194,11 +194,11 @@ Website hosting provider:
 
 ### Steps so far taken
 
-- [ ] GitHub notified of Organization and Repository distributing malware
-- [ ] LinkedIn notified of User attempting to stage malware via fraudulent job interview/offer-s
-- [ ] Hostinger notified of threat actor using their Org's infra for crime
-- [ ] Notion notified of fraudulent job descriptions being used to attempt to stage malware via fake job interview/offer-s
-- [ ] NameCheap notified of malware being distributed via one of their sold domain names
+- [x] GitHub notified of Organization and Repository distributing malware
+- [x] LinkedIn notified of User attempting to stage malware via fraudulent job interview/offer-s
+- [x] Hostinger notified of threat actor using their Org's infra for crime
+- [x] Notion notified of fraudulent job descriptions being used to attempt to stage malware via fake job interview/offer-s
+- [x] NameCheap notified of malware being distributed via one of their sold domain names
 
 
 ______
@@ -410,6 +410,7 @@ delivered is a boost to reputation and morale.
 Simultaneously I am ungrateful to Claudia and those this threat actor
 represents.  Not cool to try and steal from people, not cool at all.
 
+
 ______
 
 
@@ -476,6 +477,13 @@ We look forward to reviewing your work—best of luck, and give it your best!
 Best regards,
   Hiring Team
 ```
+
+#### Editor's note
+
+The handy dandy `grep` one-liner at the top of [TLDR][heading__tldr]
+sub-section was indeed dandy!  The most time consuming process of scorching the
+earth for this threat actor were Who Is lookups and documenting this all in an
+easy to digest way.
 
 
 ______
