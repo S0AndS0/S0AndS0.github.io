@@ -388,7 +388,7 @@ pictures:
 [heading__ingredients]: #ingredients
 
 
-- 1.5 cup of rice
+- 1.5 Cup of rice (long grain seems to work best)
 - 4 Table spoons of curry powder
 - 2.5 Table spoons of red-pepper flakes
 - 0.25 cup of minced garlic
@@ -401,7 +401,7 @@ pictures:
 - 3.5 Pounds of chicken tenders, or breasts if in a bind
 - Butter
 
-> Tip; this recipe well with beef, or pork, substituted for chicken
+> Tip; this recipe also works well with beef, or pork, substituted for chicken
 
 
 ______
@@ -419,6 +419,7 @@ ______
 - Spatula
 - Large soup spoon
 - 5 bowls or plates
+- 2 to 6 forks
 
 
 ______
@@ -459,7 +460,8 @@ ______
 
 - Spread rice on top and between mushrooms
 
-> Tip; reducing contact with walls of slow-cooker helps with future clean-up
+> Tip; reducing contact with walls of slow-cooker and rice helps with future
+> clean-up
 
 ### Curry pepper and garlic
 [heading__curry_pepper_and_garlic]: #curry-pepper-and-garlic
@@ -479,14 +481,14 @@ ______
 
 > Tip; swapping [Curry pepper and garlic][heading__curry_pepper_and_garlic] and
 > [Coconut milk][heading__coconut_milk] steps may be wise to avoid clumping of
-> dry ingredients
+> dry ingredients.  Order originally shown here was simpler for documentation
 
 ### Sauce on rice
 [heading__sauce_on_rice]: #sauce-on-rice
 
 {% include modules/includes-picture/picture.html name='007-sauce-on-rice' %}
 
-- Pour about half of sauce over rice and other ingredients
+- Pour about half of mixture sauce over rice and other ingredients
 
 > Tip; using the mixing fork to nudge, and poke, helps coax sauce into crevices
 
@@ -495,7 +497,7 @@ ______
 
 {% include modules/includes-picture/picture.html name='008-sliced-broccoli' %}
 
-- Slice broccoli stems thin like coins and layer on top of saucy rice
+- Slice broccoli stems thin, like coins, and layer on top of saucy rice
 - Stuff broccoli florets along walls of slow-cooker
 
 ### Sauce on broccoli
@@ -513,7 +515,8 @@ ______
 - Cook for about 8 hours on low
 
 > Tip; placing slow-cooker on a cookie sheet may help with catching bubbling
-> over, and subsequent clean-up, caused by ingredients having too much moisture
+> over, and subsequent clean-up, caused by ingredients having much moisture and
+> viscosity of sauce
 
 ### Onion and pepper
 [heading__onion_and_pepper]: #onion-and-pepper
