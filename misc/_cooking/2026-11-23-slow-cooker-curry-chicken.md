@@ -6,20 +6,20 @@ date: 2026-11-23 09:00:00 -0700
 categories: cooking
 
 image: assets/images/cooking/2026-11-23-slow-cooker-curry-chicken/010-finished-and-steamy.jpg
-# social_comment:
-#   links:
-#     - text: Blue Sky
-#       href: 
-#       title: Link to Post thread for this post
-#     - text: LinkedIn
-#       href: 
-#       title: Link to comment thread for this post
-#     - text: Mastodon
-#       href: 
-#       title: Link to Toot thread for this post
-#     - text: Twitter
-#       href: 
-#       title: Link to Tweet thread for this post
+social_comment:
+  links:
+    - text: Blue Sky
+      href: https://bsky.app/profile/s0-and-s0.bsky.social/post/3n3wxumj4hc2k
+      title: Link to Post thread for this post
+    - text: LinkedIn
+      href: https://www.linkedin.com/posts/s0ands0_simple-to-prep-easy-to-cook-cost-effective-share-7535052784711294976-serw/
+      title: Link to comment thread for this post
+    - text: Mastodon
+      href: https://mastodon.social/@S0AndS0/117735200606145206
+      title: Link to Toot thread for this post
+    - text: Twitter
+      href: https://x.com/S0_And_S0/status/2129287147584950508
+      title: Link to Tweet thread for this post
 
 pictures:
   001-raw-chicken-tenders:
@@ -381,6 +381,7 @@ pictures:
   - [Sauce on broccoli][heading__sauce_on_broccoli]
   - [Finished and steamy][heading__finished_and_steamy]
   - [Onion and pepper][heading__onion_and_pepper]
+- [Notes and additional tips][heading__notes_and_additional_tips]
 
 
 ## Ingredients
@@ -391,14 +392,16 @@ pictures:
 - 4 Table spoons of curry powder
 - 2.5 Table spoons of red-pepper flakes
 - 0.25 cup of minced garlic
-- 1 can of coconut milk
-- 1 broccoli crown (about 0.75 pounds)
-- 1 pound of baby carrots
-- 1 medium package of sliced mushrooms
-- 1 whole onion
-- 1 bell pepper
-- 3.5 pounds of chicken tenders or breasts
-- butter
+- 1 Can of coconut milk
+- 1 Broccoli crown (about 0.75 pounds)
+- 1 Pound of baby carrots
+- 1 Medium package of sliced mushrooms
+- 1 Whole onion
+- 1 Bell pepper
+- 3.5 Pounds of chicken tenders, or breasts if in a bind
+- Butter
+
+> Tip; this recipe well with beef, or pork, substituted for chicken
 
 
 ______
@@ -407,14 +410,15 @@ ______
 ## Kit
 [heading__kit]: #kit
 
+
 - Slow cooker
 - Cutting board
 - Chopping knife
 - Colander
-- pan with lid
-- spatula
-- large soup spoon
-- 5 bowls
+- Pan with lid
+- Spatula
+- Large soup spoon
+- 5 bowls or plates
 
 
 ______
@@ -429,28 +433,31 @@ ______
 
 {% include modules/includes-picture/picture.html name='001-raw-chicken-tenders' %}
 
-- Layer chicken tenders in cross-hatch
+- Layer chicken tenders cross wise so that muscle grain of one layer is
+  perpendicular to next
 
 ### Carrot wall
 [heading__carrot_wall]: #carrot-wall
 
 {% include modules/includes-picture/picture.html name='002-carrot-wall' %}
 
-- Wash then stuff carrots between wall of slow-cooker and meat
+- Wash then stuff carrots between wall of slow-cooker and meat, like pillars
+- Remaining carrots can be laid on top to further mitigate contact of other
+  ingredients with wall of slow-cooker
 
 ### Mushroom layer
 [heading__mushroom_layer]: #mushroom-layer
 
 {% include modules/includes-picture/picture.html name='003-mushroom-layer' %}
 
-- Wash then place sliced mushrooms vertically on top of chicken
+- Wash then place sliced mushrooms aligned vertically on top of chicken
 
 ### Rice bed
 [heading__rice_bed]: #rice-bed
 
 {% include modules/includes-picture/picture.html name='004-rice-bed' %}
 
-- spread rice on top and between mushrooms
+- Spread rice on top and between mushrooms
 
 > Tip; reducing contact with walls of slow-cooker helps with future clean-up
 
@@ -461,6 +468,8 @@ ______
 
 - Add curry power, red pepper flakes, and minced garlic to mixing container
 
+> Tip; reusing the measuring container from rice helps reduce dishes used
+
 ### Coconut milk
 [heading__coconut_milk]: #coconut-milk
 
@@ -469,7 +478,8 @@ ______
 - Mix coconut milk with seasonings
 
 > Tip; swapping [Curry pepper and garlic][heading__curry_pepper_and_garlic] and
-> [Coconut milk][heading__coconut_milk] steps may be wise to avoid clumping
+> [Coconut milk][heading__coconut_milk] steps may be wise to avoid clumping of
+> dry ingredients
 
 ### Sauce on rice
 [heading__sauce_on_rice]: #sauce-on-rice
@@ -477,6 +487,8 @@ ______
 {% include modules/includes-picture/picture.html name='007-sauce-on-rice' %}
 
 - Pour about half of sauce over rice and other ingredients
+
+> Tip; using the mixing fork to nudge, and poke, helps coax sauce into crevices
 
 ### Sliced broccoli
 [heading__sliced_broccoli]: #sliced-broccoli
@@ -500,14 +512,38 @@ ______
 
 - Cook for about 8 hours on low
 
+> Tip; placing slow-cooker on a cookie sheet may help with catching bubbling
+> over, and subsequent clean-up, caused by ingredients having too much moisture
+
 ### Onion and pepper
 [heading__onion_and_pepper]: #onion-and-pepper
 
 {% include modules/includes-picture/picture.html name='011-onion-and-pepper' %}
 
 - Wash bell pepper and onion
-- Slice onion and bell pepper then brown and caramelize with butter in pan
+- Slice onion and bell pepper then brown, and caramelize, with butter in pan
+  with heat set slightly higher than medium
+- Add to top of each plate or bowl to provide flavor, and texture, verity
 
 > Tip; starting this step around the 7.5 hour mark, allows for reclaiming time
 > during plating
+>
+> Note; using real butter instead of vegetable oil is recommended, because less
+> is required to prevent sticking and flavor is much richer
 
+______
+
+
+## Notes and additional tips
+[heading__notes_and_additional_tips]: #notes-and-additional-tips
+
+
+Leftovers stored in lidded bowls can last for many days in fridge, so is good
+for meal prep.  When reheating it is advisable to use a ceramic plate as cover,
+and either glass or ceramic bowl, to prevent spraying insides of microwave;
+generally 4 minutes on high is perfect, though oven mitts are required for
+transferring from microwave to dinner table.
+
+Separating sauce into thirds and using first third over chicken at the
+[Mushroom layer][heading__mushroom_layer] step may help keep meat moister.  For
+beef and pork this is less of an issue than with chicken.
